@@ -31,14 +31,28 @@
     <hr>
     <article>
       <h4>Optional:</h4>
-      <label>Select your Gender:</label>
+      <div><label>Select your Gender:</label>
        <br>
-      <label>Male</label>
-      <input type="radio" name="gender">
-      <label>Female</label>
-      <input type="radio">
-      <label>Others</label>
-      <input type="radio">
+      <label for="Male">Male</label>
+      <input type="radio" name="gender" id="Male" checked>
+      <label for="Female">Female</label>
+      <input type="radio" name="gender" id="Female">
+      <label for="Others">Others</label>
+      <input type="radio" name="gender" id="Others"></div>
+      <br>
+      <div>
+        <Label for="agreement">please click the checkbox to agree with the agrrement</Label>
+        <br>
+        <input type="checkbox" id="agreement">
+      </div>
+      <div>
+        <label for="time zone">Please select your time zone</label>
+        <select name="time zone" id="time zone">
+          <option value="not Select" disabled selected>not selected</option>
+          <option value="EST">EST</option>
+          <option value="MST">MST</option>
+        </select>
+      </div>
 
     </article>
   </fieldset>
