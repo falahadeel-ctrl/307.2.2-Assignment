@@ -1,0 +1,66 @@
+body,
+html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  box-sizing: border-box;
+  background:conic-gradient(rgba(106, 253, 98, 0.563), rgba(17, 39, 147, 0.503));
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+
+fieldset {
+  box-shadow: black 3px 3px 1px;
+  background-color: white;
+  position: relative;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 150px;
+} 
+
+.centric {
+  text-align: center;
+}
+
+fieldset div:not(:has(label)){
+  color: rgba(98, 160, 253);
+}
+
+a:visited {
+  color: red;
+}
+
+a:hover {
+  color: green;
+}
+
+fieldset input[type="button"] {
+  background-color: rgba(98, 160, 253);
+  color: white;
+  border-radius: 10%;
+}
+
+fieldset h3 {
+  text-decoration: underline;
+}
+.playwrite-nz-guides-regular {
+  font-family: "Playwrite NZ Guides", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+div {
+  margin: 5%;
+}
+
+
+
+
+
+
