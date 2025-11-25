@@ -29,3 +29,9 @@ fieldset{
 article{
   display:inline-block
 }
+fieldset section {
+  text-align: center;
+}
+fieldset section label{
+  text-align: left;
+}
